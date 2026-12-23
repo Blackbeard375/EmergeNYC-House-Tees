@@ -1,29 +1,27 @@
 # EmergeNYC House Tees
 
-Company-specific station tees for 23 Manhattan and Brooklyn crews, selectable in the F4 uniform menu.
+Company station tees for 23 Manhattan and Brooklyn crews, selectable through F4.
 
-[Download v1.0 for Windows](https://github.com/Blackbeard375/EmergeNYC-House-Tees/releases/download/v1.0/EmergeNYC-House-Tees-v1.0.zip)
+[Download the latest Windows release](https://github.com/Blackbeard375/EmergeNYC-House-Tees/releases/latest)
+
+## Fire Academy
+
+v1.1 adds company tee selection for mapped Fire Academy crews when the selected riding position has a compatible stock shirt. Open **F4 → Change Uniform** to select a tee. Live Academy outfit switching and multiplayer visibility still need in-game verification.
 
 ## Install
 
-1. Close EmergeNYC. In Steam, right-click **EmergeNYC → Manage → Browse local files**. This opens the game folder containing **EMERGENYC.exe**.
-2. Extract the all-in-one ZIP. Copy **BepInEx**, **dotnet**, **winhttp.dll**, **doorstop_config.ini**, and **.doorstop_version** directly into that game folder, beside **EMERGENYC.exe**. Use the main game folder, not its Mods subfolder. See **READ ME FIRST.txt** in the ZIP for the final folder layout.
-3. Launch the game normally. The first launch may take longer. Select a supported firefighter, press **F4**, pick the tee, and choose **Change Uniform**.
-
-If you already have a working BepInEx 6 IL2CPP installation, copy only **BepInEx/plugins/HouseWear.dll** from the ZIP into the game’s **BepInEx/plugins/** folder.
-
-## Multiplayer
-
-Each player installs the same release locally. The lobby does not distribute the mod or artwork. Two-client outfit visibility and switching still need verification.
-
-## Uninstall the tees
-
-Close the game and remove **HouseWear.dll** from **EmergeNYC/BepInEx/plugins/**.
+1. Close EmergeNYC. In Steam, use **Manage → Browse local files** to open the folder containing **EMERGENYC.exe**.
+2. Extract the release ZIP. For a first install, follow **READ ME FIRST.txt** to copy the bundled BepInEx loader and plugin into the game folder beside **EMERGENYC.exe**. If v1.0 is already installed, replace only **BepInEx/plugins/HouseWear.dll**.
+3. Launch EmergeNYC, select a supported firefighter, and open **F4 → Change Uniform**. The first launch on a fresh install may take longer while the loader initializes.
 
 ## Supported companies
 
 - **Manhattan:** Engines 30, 31, 32, 49, 78 and 85; Ladders 57, 66, 68, 74 and 75; Rescue 9; Squad 28.
 - **Brooklyn:** Engines 214, 222, 227 and 234; Ladders 111, 123, 176 and 117; Rescue 2; Squad 252.
 - **Shared options:** E30/L75 Harlem Heights and Swing the Tiller, E31/L74 Midtown Mafia, and E78/L57 Vintage.
+
+## Multiplayer and removal
+
+Each player installs the same release locally. The lobby does not transfer the DLL or the artwork. To remove the tees, close the game and remove **BepInEx/plugins/HouseWear.dll**.
 
 Unofficial Windows mod. BepInEx and its third-party notices are included in the ZIP.
