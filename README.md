@@ -1,5 +1,7 @@
 # EmergeNYC House Tees
 
+**Multiplayer testing:** [Download v1.3](https://github.com/Blackbeard375/EmergeNYC-House-Tees/releases/tag/v1.3). Use the same build on both PCs. Live visibility and Ladder 75 Lieutenant and Chauffeur checks are pending.
+
 Company station tees for 23 Manhattan and Brooklyn crews, selectable through F4.
 
 [Download the latest Windows release](https://github.com/Blackbeard375/EmergeNYC-House-Tees/releases/latest)
